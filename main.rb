@@ -4,7 +4,7 @@
   
 file = "12 / 2 * 1.5" # whatever you want
 convert = file.chars
-allow = ["+","-","*","/","**"," ","(",")","."] # the whitelist
+allow = ["+","-","*","/","(",")","."] # the whitelist
 begin
     Float((convert - allow).join("")) # this prevents non-math operations and ruby will throw an error
     return eval(file) # this evals the math 
