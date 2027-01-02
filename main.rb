@@ -1,3 +1,4 @@
+# owner: Rauchmn, license: BSD-3-Clause
 # this is the engine for powering .math files, please include this file if making a .math file working
 # a .math file is plain text
 # both .math and .maths file are recognized as the same format
